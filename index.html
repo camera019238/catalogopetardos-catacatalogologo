@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Documentos</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #f5f5f5;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      text-align: center;
+    }
+
+    .container a {
+      display: inline-block;
+      margin: 0 15px;
+      padding: 12px 24px;
+      text-decoration: none;
+      color: #fff;
+      background: #007bff;
+      border-radius: 4px;
+      font-size: 16px;
+    }
+
+    .container a:hover {
+      background: #0056b3;
+    }
+
+    /* Botón invisible en la esquina inferior derecha */
+    .secret-button {
+      position: fixed;
+      right: 0;
+      bottom: 0;
+      width: 40px;
+      height: 40px;
+      opacity: 0;
+      cursor: pointer;
+    }
+
+    /* Botón visible en la esquina superior derecha */
+    .top-right-button {
+      position: fixed;
+      right: 15px;
+      top: 15px;
+      padding: 10px 18px;
+      background: #28a745;
+      color: white;
+      text-decoration: none;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+
+    .top-right-button:hover {
+      background: #1e7e34;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a href="/catalogo.pdf">Ver catálogo</a>
+    <a href="/secreto.pdf">Ver secreto</a>
+  </div>
+
+  <a href="/password.pdf" class="secret-button"></a>
+
+  <!-- Nuevo botón arriba a la derecha -->
+  <a href="/page1.html" class="top-right-button">Page 1</a>
+
+</body>
+</html>

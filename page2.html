@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page 2 - Contraseña</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #e8e8e8;
+      font-family: Arial, sans-serif;
+    }
+
+    .box {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+      text-align: center;
+      width: 300px;
+    }
+
+    input[type="password"] {
+      width: 90%;
+      padding: 10px;
+      margin-top: 10px;
+      border: 1px solid #aaa;
+      border-radius: 5px;
+      font-size: 16px;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: linear-gradient(90deg, #000428, #004e92);
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      opacity: 0.85;
+    }
+
+    .error {
+      margin-top: 15px;
+      color: red;
+      font-size: 14px;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+    <h2>Introduce la contraseña</h2>
+    <input id="pass" type="password" placeholder="Contraseña">
+    <button onclick="checkPass()">Enviar</button>
+    <div id="error" class="error">Contraseña incorrecta</div>
+  </div>
+
+  <script>
+    function checkPass() {
+      const correct = "nometersejamasenmicuenta Re019238b 120513";
+      const input = document.getElementById("pass").value;
+      const error = document.getElementById("error");
+
+      if (input === correct) {
+        window.location.href = "/password.pdf";
+      } else {
+        error.style.display = "block";
+      }
+    }
+  </script>
+
+</body>
+</html>

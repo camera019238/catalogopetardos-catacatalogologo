@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page 1</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-size: cover;
+            background-position: center;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Fondo por defecto (PC) */
+        body {
+            background-image: url("fondo_pc.jpg");
+        }
+
+        /* Fondo para móviles */
+        @media (max-width: 768px) {
+            body {
+                background-image: url("fondo_movil.jpg");
+            }
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .btn {
+            padding: 15px 25px;
+            font-size: 20px;
+            text-align: center;
+            background-color: #ffffffcc;
+            border: 2px solid black;
+            border-radius: 10px;
+            cursor: pointer;
+            text-decoration: none;
+            color: black;
+            transition: 0.2s;
+        }
+
+        .btn:hover {
+            background-color: #ddd;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <a class="btn" href="/catalogo.pdf">Catálogo</a>
+        <a class="btn" href="/secreto.pdf">Secreto</a>
+        <a class="btn" href="/index.html">Pa' casa</a>
+        <a class="btn" href="/page2.html">Next page</a>
+    </div>
+
+</body>
+</html>
